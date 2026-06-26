@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  rainfall-predictor:
+    build: .
+    container_name: rainfall-predictor
+    ports:
+      - "8501:8501"
+    volumes:
+      - .:/app # live-reload during development
+    restart: unless-stopped
